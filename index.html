@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Élevage, alimentation, soins et prévention pour vos animaux</title>
+  <meta name="description" content="Guides pratiques pour bien élever et soigner vos animaux : chiens, chats, poules et basse-cour, lapins et rongeurs. Alimentation, hygiène, vaccination et prévention.">
+  <link rel="canonical" href="https://mon-carnet-animaux.fr/">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== En-tête et menu ===== -->
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">🌿 Mon Carnet Animaux</a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Ouvrir le menu">
+      <label for="menu-toggle" class="burger" aria-hidden="true">☰</label>
+
+      <nav aria-label="Navigation principale">
+        <ul class="menu">
+          <li><a href="index.html" class="actif">Accueil</a></li>
+          <li><a href="index.html#elevage">Élevage</a></li>
+          <li><a href="index.html#alimentation">Alimentation</a></li>
+          <li><a href="index.html#soins">Soins &amp; Hygiène</a></li>
+          <li><a href="index.html#vaccination">Vaccination</a></li>
+          <li><a href="index.html#videos">Nos Vidéos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Bannière + recherche ===== -->
+    <section class="banniere">
+      <div class="conteneur">
+        <h1>Bien élever, bien nourrir, bien soigner vos animaux</h1>
+        <p>Des guides clairs et pratiques sur l'élevage, l'alimentation, les soins quotidiens et la prévention.</p>
+
+        <form class="recherche" id="recherche" role="search">
+          <input type="search" id="recherche-champ" placeholder="Rechercher un animal ou un sujet (ex : poules, croquettes…)" aria-label="Rechercher">
+          <button type="submit">🔍 Rechercher</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Animaux populaires ===== -->
+    <section class="section" id="animaux">
+      <div class="conteneur">
+        <h2 class="section-titre">Les animaux populaires</h2>
+        <p class="section-sous-titre">Choisissez votre compagnon ou votre élevage pour accéder aux guides adaptés.</p>
+
+        <div class="grille">
+          <a class="carte-animal" href="#derniers-guides" data-mots="chien chiens croquettes éducation">
+            <span class="emoji" aria-hidden="true">🐶</span>
+            <h3>Chiens</h3>
+            <p>Alimentation, éducation, santé et vaccins.</p>
+          </a>
+          <a class="carte-animal" href="#derniers-guides" data-mots="chat chats litière croquettes">
+            <span class="emoji" aria-hidden="true">🐱</span>
+            <h3>Chats</h3>
+            <p>Nutrition, hygiène, stérilisation et prévention.</p>
+          </a>
+          <a class="carte-animal" href="guides/alimentation-poules-pondeuses.html" data-mots="poules poule pondeuses basse-cour oeufs œufs poulailler">
+            <span class="emoji" aria-hidden="true">🐔</span>
+            <h3>Poules &amp; Basse-cour</h3>
+            <p>Poulailler, ponte, alimentation et santé du troupeau.</p>
+          </a>
+          <a class="carte-animal" href="#derniers-guides" data-mots="lapin lapins rongeurs cochon d'inde hamster foin">
+            <span class="emoji" aria-hidden="true">🐰</span>
+            <h3>Lapins &amp; Rongeurs</h3>
+            <p>Foin, granulés, habitat et soins du quotidien.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Derniers guides ===== -->
+    <section class="section alt" id="derniers-guides">
+      <div class="conteneur">
+        <h2 class="section-titre">Derniers guides publiés</h2>
+        <p class="section-sous-titre">Nos fiches pratiques les plus récentes.</p>
+
+        <div class="grille">
+          <a class="carte-guide" href="guides/alimentation-poules-pondeuses.html" data-mots="poules pondeuses alimentation ration oeufs œufs">
+            <div class="visuel" aria-hidden="true">🥚</div>
+            <div class="contenu">
+              <span class="etiquette">Alimentation</span>
+              <h3>Alimenter ses poules pondeuses</h3>
+              <p>Rations, compléments, eau et erreurs à éviter pour une bonne ponte.</p>
+              <span class="date">Publié le 19 décembre 2026</span>
+            </div>
+          </a>
+
+          <a class="carte-guide" href="guides/article-modele.html" data-mots="modèle gabarit article exemple">
+            <div class="visuel" aria-hidden="true">📝</div>
+            <div class="contenu">
+              <span class="etiquette">Modèle</span>
+              <h3>Article modèle</h3>
+              <p>Le gabarit à dupliquer pour publier vos prochains guides.</p>
+              <span class="date">Gabarit de travail</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Thématiques (cibles du menu) ===== -->
+    <section class="section" id="thematiques">
+      <div class="conteneur">
+        <h2 class="section-titre">Explorer par thématique</h2>
+        <p class="section-sous-titre">Les quatre piliers pour prendre soin de vos animaux.</p>
+
+        <div class="grille">
+          <a class="carte-animal" id="elevage" href="#derniers-guides" data-mots="élevage reproduction habitat">
+            <span class="emoji" aria-hidden="true">🏡</span>
+            <h3>Élevage</h3>
+            <p>Habitat, reproduction, organisation du quotidien.</p>
+          </a>
+          <a class="carte-animal" id="alimentation" href="guides/alimentation-poules-pondeuses.html" data-mots="alimentation nourriture ration">
+            <span class="emoji" aria-hidden="true">🌾</span>
+            <h3>Alimentation</h3>
+            <p>Rations, compléments et bons réflexes nutritionnels.</p>
+          </a>
+          <a class="carte-animal" id="soins" href="#derniers-guides" data-mots="soins hygiène toilettage parasites">
+            <span class="emoji" aria-hidden="true">🧼</span>
+            <h3>Soins &amp; Hygiène</h3>
+            <p>Toilettage, propreté, parasites et bien-être.</p>
+          </a>
+          <a class="carte-animal" id="vaccination" href="guides/article-modele.html" data-mots="vaccination vaccin prévention vétérinaire">
+            <span class="emoji" aria-hidden="true">💉</span>
+            <h3>Vaccination</h3>
+            <p>Calendriers indicatifs et prévention. Toujours à valider avec votre vétérinaire.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Vidéos ===== -->
+    <section class="section alt" id="videos">
+      <div class="conteneur">
+        <h2 class="section-titre">Nos vidéos</h2>
+        <p class="section-sous-titre">Retrouvez chaque guide en vidéo : formats longs sur YouTube, formats courts sur TikTok et Instagram.</p>
+        <p style="text-align:center">
+          <a class="etiquette" href="https://www.youtube.com/@VOTRE-CHAINE" target="_blank" rel="noopener">▶ YouTube</a>
+          <a class="etiquette" href="https://www.tiktok.com/@VOTRE-COMPTE" target="_blank" rel="noopener">♪ TikTok</a>
+          <a class="etiquette" href="https://www.instagram.com/VOTRE-COMPTE" target="_blank" rel="noopener">◎ Instagram</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Pied de page ===== -->
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <h4>🌿 Mon Carnet Animaux</h4>
+          <p>Élevage, alimentation, soins quotidiens et prévention pour tous vos animaux.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#elevage">Élevage</a></li>
+            <li><a href="index.html#alimentation">Alimentation</a></li>
+            <li><a href="index.html#soins">Soins &amp; Hygiène</a></li>
+            <li><a href="index.html#vaccination">Vaccination</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Suivez-nous</h4>
+          <p class="reseaux">
+            <a href="https://www.youtube.com/@VOTRE-CHAINE" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://www.tiktok.com/@VOTRE-COMPTE" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://www.instagram.com/VOTRE-COMPTE" target="_blank" rel="noopener">Instagram</a>
+          </p>
+          <p><a href="mentions-legales.html">Mentions légales</a></p>
+        </div>
+      </div>
+
+      <div class="avertissement">
+        <p><strong>Avertissement vétérinaire :</strong> les informations de ce site sont données à titre général et ne remplacent pas l'avis d'un vétérinaire. Pour toute question sur la vaccination, les maladies ou les traitements, consultez un vétérinaire pour un avis adapté à chaque animal.</p>
+        <p>© 2026 Mon Carnet Animaux — mon-carnet-animaux.fr — Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
