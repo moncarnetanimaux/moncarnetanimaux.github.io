@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- À MODIFIER : titre (≈ 60 caractères) et description (≈ 155 caractères) pour le référencement -->
+  <title>[Titre de l'article] : guide complet</title>
+  <meta name="description" content="[Résumé de l'article en une ou deux phrases, avec le mot-clé principal.]">
+  <!-- À MODIFIER : adresse de l'article -->
+  <link rel="canonical" href="https://mon-carnet-animaux.fr/guides/[nom-de-l-article].html">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="../index.html">🌿 Mon Carnet Animaux</a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Ouvrir le menu">
+      <label for="menu-toggle" class="burger" aria-hidden="true">☰</label>
+      <nav aria-label="Navigation principale">
+        <ul class="menu">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../index.html#elevage">Élevage</a></li>
+          <li><a href="../index.html#alimentation">Alimentation</a></li>
+          <li><a href="../index.html#soins">Soins &amp; Hygiène</a></li>
+          <li><a href="../index.html#vaccination">Vaccination</a></li>
+          <li><a href="../index.html#videos">Nos Vidéos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur">
+
+    <p class="fil-ariane"><a href="../index.html">Accueil</a> › [Catégorie] › [Animal ou thème]</p>
+
+    <div class="article-entete">
+      <span class="etiquette">[Catégorie]</span>
+      <h1>[Titre principal de l'article]</h1>
+      <p class="meta">Publié le [JJ mois AAAA] · Lecture : [X] min</p>
+      <p class="chapeau">[Introduction en 2 phrases : le problème que l'article résout et ce que le lecteur va apprendre.]</p>
+    </div>
+
+    <div class="mise-en-page">
+
+      <!-- Le sommaire se génère automatiquement à partir des titres H2 et H3 de l'article -->
+      <aside class="sommaire" aria-label="Sommaire">
+        <h2>📑 Sommaire</h2>
+        <div id="sommaire-liste"></div>
+      </aside>
+
+      <article class="article">
+
+        <h2>[Première grande partie]</h2>
+        <p>[Texte d'introduction de la partie.]</p>
+
+        <h3>[Sous-partie]</h3>
+        <p>[Texte détaillé.]</p>
+        <ul>
+          <li>[Point clé 1]</li>
+          <li>[Point clé 2]</li>
+          <li>[Point clé 3]</li>
+        </ul>
+
+        <!-- ENCADRÉ : CONSEIL PRATIQUE -->
+        <div class="encadre conseil">
+          <span class="encadre-titre">💡 Conseil pratique</span>
+          <p>[Astuce concrète et applicable immédiatement.]</p>
+        </div>
+
+        <h2>[Deuxième grande partie]</h2>
+        <p>[Texte.]</p>
+
+        <!-- ENCADRÉ : ATTENTION (facultatif) -->
+        <div class="encadre attention">
+          <span class="encadre-titre">⚠️ Attention</span>
+          <p>[Erreur courante ou point de vigilance.]</p>
+        </div>
+
+        <h2>Tableau de rationnement</h2>
+        <div class="tableau-conteneur">
+          <table>
+            <caption>[Titre du tableau, ex : Repères de rationnement selon l'âge]</caption>
+            <thead>
+              <tr>
+                <th>Stade / Âge</th>
+                <th>Type d'aliment</th>
+                <th>Quantité indicative</th>
+                <th>Remarques</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>[Jeune]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+              </tr>
+              <tr>
+                <td>[Adulte]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+              </tr>
+              <tr>
+                <td>[Senior / gestation / saison]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Tableau de vaccination et prévention</h2>
+        <div class="tableau-conteneur">
+          <table>
+            <caption>Calendrier indicatif (à valider avec votre vétérinaire)</caption>
+            <thead>
+              <tr>
+                <th>Âge</th>
+                <th>Vaccin / soin préventif</th>
+                <th>Rappel</th>
+                <th>Remarques</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>[Âge]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+              </tr>
+              <tr>
+                <td>[Âge]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+                <td>[…]</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- ENCART OBLIGATOIRE dès que l'article parle de vaccination, maladies ou traitements -->
+        <div class="encadre rappel-veto">
+          <span class="encadre-titre">🩺 Rappel vétérinaire</span>
+          <p>Pour toute question concernant la vaccination, les maladies ou les traitements, consultez un vétérinaire pour un avis adapté à chaque animal. Les informations de ce guide sont générales et ne remplacent pas un diagnostic ni une prescription.</p>
+        </div>
+
+        <h2>Récapitulatif</h2>
+        <div class="tableau-conteneur">
+          <table>
+            <caption>L'essentiel à retenir</caption>
+            <thead>
+              <tr>
+                <th>Élément</th>
+                <th>À retenir</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>[Élément 1]</td>
+                <td>[…]</td>
+              </tr>
+              <tr>
+                <td>[Élément 2]</td>
+                <td>[…]</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </article>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <h4>🌿 Mon Carnet Animaux</h4>
+          <p>Élevage, alimentation, soins quotidiens et prévention pour tous vos animaux.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="../index.html#elevage">Élevage</a></li>
+            <li><a href="../index.html#alimentation">Alimentation</a></li>
+            <li><a href="../index.html#soins">Soins &amp; Hygiène</a></li>
+            <li><a href="../index.html#vaccination">Vaccination</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Suivez-nous</h4>
+          <p class="reseaux">
+            <a href="https://www.youtube.com/@VOTRE-CHAINE" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://www.tiktok.com/@VOTRE-COMPTE" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://www.instagram.com/VOTRE-COMPTE" target="_blank" rel="noopener">Instagram</a>
+          </p>
+          <p><a href="../mentions-legales.html">Mentions légales</a></p>
+        </div>
+      </div>
+      <div class="avertissement">
+        <p><strong>Avertissement vétérinaire :</strong> les informations de ce site sont données à titre général et ne remplacent pas l'avis d'un vétérinaire. Pour toute question sur la vaccination, les maladies ou les traitements, consultez un vétérinaire pour un avis adapté à chaque animal.</p>
+        <p>© 2026 Mon Carnet Animaux — mon-carnet-animaux.fr — Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
